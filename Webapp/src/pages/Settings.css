@@ -1,0 +1,190 @@
+.settings {
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.settings__form {
+  display: grid;
+  gap: 1rem;
+}
+
+.settings__fieldset {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.settings__fieldset legend {
+  font-weight: 600;
+  padding: 0 0.5rem;
+}
+
+.settings__fieldset label {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.settings__passwordField {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.settings__scanButton {
+  margin-top: 0.75rem;
+}
+
+.settings__passwordRow {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.settings__passwordToggle {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.35);
+  color: inherit;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.65rem;
+  cursor: pointer;
+}
+
+.settings__passwordToggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.settings__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.settings__fieldset input {
+  padding: 0.55rem 0.7rem;
+  border-radius: 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: white;
+  color: black;
+}
+
+.settings__fieldset input:focus {
+  outline: 2px solid rgba(100, 255, 255, 0.5);
+}
+
+.settings__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.settings__status {
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.settings__status--success {
+  color: #a5ffb3;
+  background: rgba(34, 43, 19, 0.37);
+}
+
+.settings__status--error {
+  color: #ff8b8b;
+  background: rgba(55, 15, 15, 0.35);
+}
+
+.settings__hint {
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 1rem;
+}
+
+.settings__wifiScans {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.settings__wifiScans h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.settings__scanTime {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin: 0 0 0.75rem 0;
+}
+
+#scanTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+#scanTable th,
+#scanTable td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#scanTable th {
+  background: rgba(0, 0, 0, 0.3);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#scanTable tbody tr:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+#scanTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.settings__scanError {
+  color: #ff8b8b;
+  background: rgba(55, 15, 15, 0.35);
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.button {
+  border-radius: 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.35);
+  color: inherit;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button.primary {
+  background: #00897b;
+  color: white;
+  border-color: #00897b;
+}
+
+.button.primary:hover:not(:disabled) {
+  background: #00695c;
+  border-color: #00695c;
+}

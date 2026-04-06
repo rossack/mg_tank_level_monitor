@@ -1,0 +1,54 @@
+.datalog-chart {
+  padding: 1rem;
+  border-radius: 1rem;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.datalog-chart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.datalog-chart__minmax {
+  opacity: 0.8;
+  color: #666666;
+}
+
+.datalog-chart__svg {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  overflow: visible;
+}
+
+.datalog-chart__grid {
+  stroke: #e0e0e0;
+  stroke-dasharray: 4 4;
+}
+
+.datalog-chart__line {
+  stroke: var(--accent);
+  stroke-width: 2;
+  fill: none;
+}
+
+.datalog-chart__legend {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+  color: #333333;
+}
+
+.datalog-chart__empty {
+  padding: 1.5rem;
+  opacity: 0.8;
+  text-align: center;
+  font-style: italic;
+  color: #666666;
+}

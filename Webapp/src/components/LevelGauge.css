@@ -1,0 +1,17 @@
+.gauge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.25rem;
+  background: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  min-width: fit-content;
+}
+
+.gauge__container {
+  width: 100%;
+  max-width: fit-content;
+  height: auto;
+}

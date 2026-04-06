@@ -1,0 +1,7 @@
+
+.qodo
+.vscode/
+build/
+mongoose.c
+mongoose.h
+packed_fs.c
