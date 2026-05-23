@@ -13,7 +13,7 @@
 
 // Configuration for STA mode
 #define WIFI_SSID "Wireless-N"
-#define WIFI_PASSWORD "wireless251"
+#define WIFI_PASSWORD "passsword"
 
 // Default MQTT settings
 #define MQTT_SERVER_HOST "192.168.0.12"
